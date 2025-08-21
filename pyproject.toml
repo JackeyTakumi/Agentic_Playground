@@ -1,0 +1,14 @@
+[project]
+name = "agentic-playground"
+version = "0.1.0"
+description = "A LangGraph-based LLM chat agent for Azure OpenAI"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "langgraph>=0.6.6",
+    "langchain>=0.3.27",
+    "langchain-openai>=0.3.30",
+    "langchain-core>=0.3.74",
+    "langchain-community>=0.3.27",
+    "python-dotenv>=1.0.0",
+]
